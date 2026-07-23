@@ -1,0 +1,6 @@
+{
+  "name": "RawLink",
+  "description": "Plataforma Inteligente para la Compra y Gestión de Materia Prima con IA",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
